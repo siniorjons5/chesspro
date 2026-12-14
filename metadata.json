@@ -1,0 +1,6 @@
+{
+  "name": "شطرنج وای‌فای",
+  "description": "بازی شطرنج دو نفره روی شبکه وای‌فای محلی با کشف خودکار حریف، ساعت شطرنج و قوانین کامل فیده",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
